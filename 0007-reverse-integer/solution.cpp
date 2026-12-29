@@ -12,6 +12,9 @@ int reverse(int x) {
                 x = x/10;
                 }
         return rev;
+
+        }
+};
     
 
         
