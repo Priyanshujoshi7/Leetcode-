@@ -10,6 +10,8 @@ int reverse(int x) {
                         }
                 rev = rev*10 + temp;
                 x = x/10;
+                }
+        
         
             
     
