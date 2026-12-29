@@ -5,4 +5,11 @@ int reverse(int x) {
         while(x!=0){
                 int temp = x%10;
                 // Check for overflow/underflow before updating ans
+                if ((rev > INT_MAX / 10) || (rev < INT_MIN / 10)) {
+                
+            
+    
+            
+
+
             
