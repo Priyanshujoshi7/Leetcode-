@@ -7,6 +7,7 @@ int reverse(int x) {
                 // Check for overflow/underflow before updating ans
                 if ((rev > INT_MAX / 10) || (rev < INT_MIN / 10)) {
                 return 0; // Return 0 if reversing x would cause overflow/underflow
+                        }
             
             
 
