@@ -9,6 +9,11 @@ int reverse(int x) {
                 return 0; // Return 0 if reversing x would cause overflow/underflow
                         }
                 rev = rev*10 + temp;
+                x = x/10;
+        
+            
+    
+            
             
             
             
